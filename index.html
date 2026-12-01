@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcelo Alegria — Product Designer (teste)</title>
+<meta name="description" content="Portfólio de Marcelo Alegria, Product Designer / UX. Versão de teste.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e0e10; --surface:#18181c; --line:#2a2a30;
+    --text:#f2f2f0; --muted:#a3a3a8; --accent:#ff5a36;
+    --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.logo{font-family:"Space Grotesk",sans-serif;line-height:1.1;letter-spacing:-.02em}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .banner{background:var(--accent);color:#111;text-align:center;font-size:13px;font-weight:500;padding:6px 12px}
+  header{position:sticky;top:0;background:rgba(14,14,16,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .logo{font-weight:700;font-size:20px;text-decoration:none}
+  .logo span{color:var(--accent)}
+  nav a{margin-left:24px;text-decoration:none;color:var(--muted);font-size:15px}
+  nav a:hover{color:var(--text)}
+  .hero{padding:120px 0 96px}
+  .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--muted);margin-bottom:28px}
+  .hero h1{font-size:clamp(40px,7vw,84px);font-weight:700;max-width:14ch}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:56ch;margin-top:24px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:64px}
+  .stat{background:var(--bg);padding:24px}
+  .stat b{display:block;font-family:"Space Grotesk";font-size:36px}
+  .stat span{color:var(--muted);font-size:14px}
+  section{padding:96px 0;border-top:1px solid var(--line)}
+  .eyebrow{color:var(--accent);font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:12px}
+  h2{font-size:clamp(30px,4vw,48px);margin-bottom:48px;max-width:20ch}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .skill{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .skill h3{font-size:20px;margin-bottom:8px}
+  .skill p{color:var(--muted);font-size:15px}
+  .case{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:40px;text-decoration:none;transition:border-color .2s,transform .2s}
+  .case:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .case + .case{margin-top:24px}
+  .thumb{aspect-ratio:4/3;border-radius:10px;background:
+      linear-gradient(135deg,rgba(255,90,54,.25),transparent 60%),
+      repeating-linear-gradient(0deg,#222228 0 1px,transparent 1px 28px),
+      repeating-linear-gradient(90deg,#222228 0 1px,transparent 1px 28px),#141418;
+    display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+  .meta span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--muted)}
+  .case h3{font-size:28px;margin-bottom:12px}
+  .case p{color:var(--muted)}
+  .more{display:inline-block;margin-top:20px;color:var(--accent);font-weight:500}
+  .contact{text-align:center}
+  .contact h2{margin:0 auto 24px}
+  .btn{display:inline-block;background:var(--accent);color:#111;text-decoration:none;font-weight:500;padding:14px 28px;border-radius:999px;margin:8px}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media (max-width:760px){
+    nav a:not(:last-child){display:none}
+    .case{grid-template-columns:1fr;padding:24px;gap:24px}
+    .hero{padding:72px 0 64px}
+    section{padding:64px 0}
+  }
+</style>
+</head>
+<body>
+<div class="banner">Versão de teste — conteúdo provisório</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">stillrocker<span>.</span></a>
+    <nav>
+      <a href="#skills">O que eu faço</a>
+      <a href="#cases">Cases</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="tag">Product Designer / UX · Specialist</span>
+    <h1>Design de produtos <em>financeiros</em> que as pessoas entendem.</h1>
+    <p>Sou Marcelo Alegria. Há mais de 25 anos transformo problemas complexos em experiências digitais simples, unindo pesquisa, métricas e interface.</p>
+    <div class="stats">
+      <div class="stat"><b>+25</b><span>anos de design digital</span></div>
+      <div class="stat"><b>UX</b><span>pesquisa, entrevistas e surveys</span></div>
+      <div class="stat"><b>UI</b><span>interfaces e design systems</span></div>
+      <div class="stat"><b>Dados</b><span>decisões guiadas por métricas</span></div>
+    </div>
+  </div>
+
+  <section id="skills">
+    <div class="wrap">
+      <p class="eyebrow">Skills</p>
+      <h2>O que eu realmente faço?</h2>
+      <div class="skills">
+        <div class="skill"><h3>Pesquisa</h3><p>Entrevistas, testes de usabilidade e desk research para entender o problema antes da solução.</p></div>
+        <div class="skill"><h3>Estratégia de produto</h3><p>Conecto decisões de design a metas de negócio, como ativação e retenção.</p></div>
+        <div class="skill"><h3>Interface</h3><p>Fluxos, protótipos e UI com foco em clareza, acessibilidade e consistência.</p></div>
+        <div class="skill"><h3>Design systems</h3><p>Componentes e padrões que aceleram o time e mantêm a qualidade.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <p class="eyebrow">Cases &amp; Portfólio</p>
+      <h2>Trabalhos selecionados</h2>
+
+      <a class="case" href="#">
+        <div>
+          <div class="meta"><span>Fintech</span><span>Pesquisa</span><span>Onboarding</span></div>
+          <h3>Case exemplo: onboarding de conta PJ</h3>
+          <p>Texto fictício. Aqui entram contexto, problema, meu papel e o resultado principal do projeto, em duas ou três linhas.</p>
+          <span class="more">Ver case →</span>
+        </div>
+        <div class="thumb">Imagem do case</div>
+      </a>
+
+      <a class="case" href="#">
+        <div>
+          <div class="meta"><span>B2B</span><span>Sistema web</span></div>
+          <h3>Case exemplo: painel de pedidos</h3>
+          <p>Texto fictício. Este bloco mostra como os cases ficam empilhados e como o layout se adapta no celular.</p>
+          <span class="more">Ver case →</span>
+        </div>
+        <div class="thumb">Imagem do case</div>
+      </a>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contato</p>
+      <h2>Vamos conversar?</h2>
+      <a class="btn" href="mailto:marcelo@stillrocker.com">Enviar e-mail</a>
+      <a class="btn ghost" href="https://www.instagram.com/stillrocker" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Stillrocker. Todos os direitos reservados.</span>
+    <span>Feito com Claude · publicado no GitHub Pages</span>
+  </div>
+</footer>
+</body>
+</html>
