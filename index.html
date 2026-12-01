@@ -3,151 +3,252 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marcelo Alegria — Product Designer (teste)</title>
-<meta name="description" content="Portfólio de Marcelo Alegria, Product Designer / UX. Versão de teste.">
+<title>Marcelo Alegria - Cases &amp; Portfólio (teste)</title>
+<meta name="description" content="Portfólio de Marcelo Alegria, Product Designer e UX/UI Specialist. Versão de teste.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,400;0,500;0,600;0,700;1,200&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#e7e7e9;--ink:#313848;--ink-2:#1c1c1c;--paper:#f5f5f5;--yellow:#ecbf2e;--line:#c7c7c7;--r:24px;--dark:#313848;--dark-ink:#f5f5f5}
-@media (prefers-color-scheme: dark){:root{--bg:#1c1c1c;--ink:#e7e7e9;--ink-2:#f5f5f5;--paper:#262b36;--line:#404040}}
+:root{
+  --bg:#e7e7e9; --ink:#313848; --yellow:#ecbf2e; --dark:#313848; --light:#f5f5f5;
+  --r:24px; --cdn:"https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/";
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:Inter,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,"Helvetica Neue",Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 32px}
 
-.banner{background:var(--yellow);color:#1c1c1c;text-align:center;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;padding:6px 12px}
+.test{background:var(--dark);color:var(--light);text-align:center;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:6px}
 
-header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
-.brand{font-weight:700;letter-spacing:-.5px;font-size:16px;text-decoration:none}
-nav a{margin-left:24px;font-size:13px;letter-spacing:2px;text-transform:uppercase;text-decoration:none}
-nav a:hover,nav a:focus-visible{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:6px}
+/* Header */
+header{padding:22px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+header .logo img{height:44px;width:auto}
+nav{display:flex;gap:22px}
+nav a{font-size:12px;letter-spacing:.6px;text-transform:uppercase}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:5px}
 
-.hero{padding:72px 0 56px}
-.kicker{font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.kicker i{width:6px;height:6px;border-radius:50%;background:var(--yellow);display:inline-block}
-.hero h1{font-weight:700;text-transform:uppercase;letter-spacing:-.03em;line-height:.92;font-size:clamp(46px,9vw,120px)}
-.hero h1 em{display:block;font-style:italic;font-weight:200;text-transform:none;letter-spacing:-.02em;position:relative;width:fit-content}
-.hero h1 em::after{content:"";position:absolute;left:0;right:8%;bottom:.08em;height:.12em;background:var(--yellow);z-index:-1;transform:rotate(-1.2deg)}
-.lead{max-width:640px;font-size:19px;margin-top:32px}
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start;padding-top:28px}
+.icon{width:42px;height:42px}
+.hero h1{font-weight:700;text-transform:uppercase;letter-spacing:-.035em;line-height:.9;font-size:clamp(52px,8.6vw,92px);margin-top:14px;position:relative;z-index:2}
+.hero h1 em{display:block;font-style:italic;font-weight:200;letter-spacing:-.03em;font-size:1.22em;line-height:.95;position:relative;width:max-content}
+.hero h1 em::after{content:"";position:absolute;left:-2%;right:-4%;bottom:.04em;height:6px;background:var(--yellow);transform:rotate(-1.6deg);border-radius:3px}
+.chips{display:flex;gap:56px;margin:18px 0 0 28px}
+.chip{border-radius:22px;padding:22px 20px;min-width:184px;display:flex;flex-direction:column;justify-content:center}
+.chip.y{background:var(--yellow);color:var(--ink)}
+.chip.d{background:var(--dark);color:var(--light);align-items:center;min-width:204px}
+.chip small{font-size:9.5px;letter-spacing:2px;text-transform:uppercase;font-weight:500}
+.chip .row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.chip .big{font-size:29px;font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.chip .dot{width:25px;height:25px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.chip .dot img{width:14px;filter:invert(1)}
+.chip.d .big{font-size:31px;font-weight:400}
 
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-top:48px}
-.stat{background:var(--paper);border-radius:var(--r);padding:24px 26px}
-.stat b{display:block;font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
-.stat b em{font-weight:200;font-style:italic;color:var(--yellow)}
-.stat span{font-size:14px;opacity:.8}
+/* Photo card with cut-outs */
+.photo{position:relative;border-radius:var(--r);overflow:visible;aspect-ratio:456/457;margin-left:-8px}
+.photo>img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.tab{position:absolute;background:var(--bg)}
+.tab.tl{top:0;left:0;width:30%;height:15%;border-bottom-right-radius:var(--r);overflow:hidden;display:flex;align-items:center}
+.tab.br{bottom:0;right:0;width:17%;height:16%;border-top-left-radius:var(--r);display:grid;place-items:center}
+/* inverse corners */
+.tab.tl::before,.tab.tl::after,.tab.br::before,.tab.br::after{content:"";position:absolute;width:var(--r);height:var(--r);background:radial-gradient(circle at 100% 100%,transparent var(--r),var(--bg) calc(var(--r) + .5px))}
+.tab.tl::before{left:100%;top:0;background:radial-gradient(circle at 100% 100%,transparent var(--r),var(--bg) calc(var(--r) + .5px))}
+.tab.tl::after{top:100%;left:0}
+.tab.br::before{right:100%;bottom:0;background:radial-gradient(circle at 0 0,transparent var(--r),var(--bg) calc(var(--r) + .5px))}
+.tab.br::after{bottom:100%;right:0;background:radial-gradient(circle at 0 0,transparent var(--r),var(--bg) calc(var(--r) + .5px))}
+.marquee{display:flex;white-space:nowrap;animation:slide 14s linear infinite;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;font-weight:500}
+.marquee span{display:inline-flex;align-items:center;gap:10px;padding-right:10px}
+.marquee span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--ink)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.arrow{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center}
+.arrow i{width:30px;height:30px;border-radius:50%;background:#1c1c1c;display:grid;place-items:center}
+.arrow svg{width:12px;stroke:#fff}
+.badge{position:absolute;left:-46px;top:23%;width:92px;height:92px;border-radius:50%;background:var(--bg);display:grid;place-items:center;z-index:3}
+.badge div{width:78px;height:78px;border-radius:50%;background:var(--yellow);position:relative}
+.badge svg{position:absolute;inset:0;animation:spin 12s linear infinite}
+.badge div::after{content:"";position:absolute;left:18%;right:18%;top:50%;height:1px;background:var(--ink);transform:rotate(-35deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
 
-section{padding:56px 0 24px;border-top:1px solid var(--line)}
-section h2{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.03em;line-height:1.1;font-weight:700;margin-bottom:32px;display:flex;gap:16px;align-items:baseline}
-section h2 .num{font-weight:200;font-style:italic;color:var(--yellow);font-size:1.15em}
+/* Skills */
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:80px 0 36px}
+.cv{position:relative}
+.cv>img{border-radius:var(--r);width:100%;aspect-ratio:457/518;object-fit:cover}
+.cv .notch{position:absolute;top:0;left:0;width:39%;height:14%;background:var(--bg);border-bottom-right-radius:var(--r)}
+.cv .notch::before,.cv .notch::after{content:"";position:absolute;width:var(--r);height:var(--r);background:radial-gradient(circle at 100% 100%,transparent var(--r),var(--bg) calc(var(--r) + .5px))}
+.cv .notch::before{left:100%;top:0}
+.cv .notch::after{top:100%;left:0}
+.skills h2{font-size:clamp(32px,4.2vw,44px);font-weight:500;letter-spacing:-.02em;line-height:1.1;margin-top:14px}
+.skills h2 em{display:block;font-style:italic;font-weight:300;font-size:1.6em;letter-spacing:-.02em}
+.pill{display:inline-flex;align-items:center;gap:14px;background:var(--yellow);border-radius:999px;padding:4px 4px 4px 24px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin-top:18px;transition:transform .2s}
+.pill:hover{transform:translateX(4px)}
+.pill i{width:28px;height:28px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.pill svg{width:11px;stroke:#fff}
 
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
-.skill{background:var(--paper);border-radius:var(--r);padding:28px}
-.skill h3{font-size:20px;font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
-.skill p{font-size:15px;opacity:.85}
+/* Cases */
+.cases{background:var(--dark);color:var(--light);border-radius:60px 60px 0 0;padding:100px 0 44px;text-align:center}
+.cases h2{font-size:40px;font-weight:700;letter-spacing:-.02em;line-height:1}
+.cases h2 em{display:block;font-style:italic;font-weight:200;font-size:2.05em;letter-spacing:-.03em;line-height:1}
+.grid{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:18px}
+.card{width:260px;display:flex;flex-direction:column;align-items:center}
+.thumb{position:relative;width:260px;height:260px;border-radius:var(--r);overflow:hidden;background:#fff}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb img.base{filter:brightness(.62) saturate(.7)}
+.thumb img.top{clip-path:circle(47% at 50% 50%);transition:clip-path .5s ease}
+.card:hover .thumb img.top,.card:focus-visible .thumb img.top{clip-path:circle(75% at 50% 50%)}
+.card small{font-size:9.5px;letter-spacing:2px;text-transform:uppercase;margin-top:14px}
+.tag{background:var(--yellow);color:var(--ink);border-radius:999px;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;padding:6px 10px;margin-top:10px}
 
-.case{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;background:var(--paper);border-radius:var(--r);padding:36px;text-decoration:none;outline:2px solid transparent;outline-offset:2px;transition:outline-color .2s,transform .2s}
-.case:hover,.case:focus-visible{outline-color:var(--yellow);transform:translateY(-2px)}
-.case + .case{margin-top:12px}
-.thumb{aspect-ratio:4/3;border-radius:16px;background:var(--dark);color:var(--dark-ink);display:flex;align-items:center;justify-content:center;font-size:13px;letter-spacing:2px;text-transform:uppercase;position:relative;overflow:hidden}
-.thumb::before{content:"";position:absolute;width:55%;aspect-ratio:1;border-radius:50%;background:var(--yellow);opacity:.9;right:-12%;bottom:-18%}
-.thumb span{position:relative}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
-.tags span{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
-.case h3{font-size:28px;letter-spacing:-.02em;line-height:1.15;font-weight:700;margin-bottom:10px}
-.case p{opacity:.85}
-.more{display:inline-block;margin-top:18px;font-weight:600;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:6px}
+/* Contact */
+.contact{background:var(--yellow);padding:68px 0}
+.box{max-width:648px;margin:0 auto;background:rgba(255,255,255,.42);border-radius:var(--r);padding:44px 32px;text-align:center;color:#5a5236}
+.box h2{font-size:clamp(28px,5vw,44px);font-weight:300;font-style:italic;letter-spacing:-.02em;color:#5a5236}
+.box p{font-size:12px;letter-spacing:.8px;margin-top:14px}
+.send{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;background:#6b6038;color:#e9dfc0;border-radius:10px;padding:8px 8px 8px 30px;margin-top:16px;min-width:332px;font-size:13px}
+.send b{background:var(--yellow);color:#4a4228;font-weight:500;border-radius:6px;padding:9px 22px}
 
-.contact p{max-width:56ch;margin-bottom:24px}
-.btn{display:inline-block;background:var(--yellow);color:#1c1c1c;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:999px;margin:0 8px 8px 0}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+/* Footer */
+footer{background:var(--dark);color:#c4c6cc;padding:120px 0 40px}
+footer .wrap{display:flex;align-items:flex-end;gap:16px}
+footer .flogo{height:56px;width:auto;opacity:.75}
+.fname{border-left:1px solid #8a8f9a;padding-left:16px;flex:1}
+.fname strong{display:block;font-size:31px;font-weight:300;letter-spacing:-.01em;line-height:1.1}
+.fname span{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #8a8f9a;margin-top:4px;padding-top:2px;font-style:italic;font-weight:300;font-size:15px}
+.fname a{font-size:9px;display:flex;align-items:center;gap:6px}
+.fname a img{width:12px;opacity:.75}
+.copy{text-align:center;font-size:11px;margin-top:40px;opacity:.6}
 
-footer{margin:56px 0 40px;padding:32px;background:var(--dark);color:var(--dark-ink);border-radius:var(--r);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
-footer b{font-size:18px;letter-spacing:-.02em}
-
-@media (max-width:760px){
-  nav a:not(:last-child){display:none}
-  .case{grid-template-columns:1fr;padding:24px;gap:24px}
-  .hero{padding:48px 0 40px}
+/* Responsive */
+@media (max-width:820px){
+  nav{display:none}
+  .hero{grid-template-columns:1fr}
+  .photo{margin:24px 0 0 0;max-width:440px;justify-self:center;width:100%}
+  .badge{left:auto;right:-10px;top:-30px}
+  .chips{gap:12px;margin-left:0;flex-wrap:wrap}
+  .skills{grid-template-columns:1fr;gap:32px;padding-top:56px}
+  .cases{border-radius:36px 36px 0 0}
+  .send{min-width:0;width:100%}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .fname{border-left:0;padding-left:0;width:100%}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){.marquee,.badge svg{animation:none}*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="banner">Versão de teste · conteúdo provisório</div>
+<div class="test">Versão de teste · conteúdo provisório</div>
 
-<header class="top">
+<header>
   <div class="wrap">
-    <a href="#" class="brand">Marcelo Alegria</a>
+    <a href="#" class="logo" aria-label="Início"><img src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/6831d550700597d66a21c8e7_Logo-MarceloAlegria.svg" alt="Marcelo Alegria"></a>
     <nav>
-      <a href="#skills">O que eu faço</a>
-      <a href="#cases">Cases</a>
+      <a href="#skills">Design skills</a>
+      <a href="#cases">Design cases</a>
+      <a href="#cases">Portfólio</a>
       <a href="#contato">Contato</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <div class="hero">
-    <p class="kicker"><span>Product Designer</span><i></i><span>UX &amp; Produto</span><i></i><span>Specialist</span></p>
-    <h1>Design de<br>produtos<em>financeiros</em></h1>
-    <p class="lead">Há mais de 25 anos transformo problemas complexos em experiências digitais simples, unindo pesquisa, métricas e interface.</p>
-    <div class="stats">
-      <div class="stat"><b>+25 <em>anos</em></b><span>de design digital</span></div>
-      <div class="stat"><b>UX</b><span>pesquisa, entrevistas e surveys</span></div>
-      <div class="stat"><b>UI</b><span>interfaces e design systems</span></div>
-      <div class="stat"><b>Dados</b><span>decisões guiadas por métricas</span></div>
+<main>
+  <div class="wrap hero">
+    <div>
+      <img class="icon" src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/6831ee37f233131a07c2924d_Icon-Specialist.svg" alt="">
+      <h1>Product<br>&amp; UX/UI<em>Design</em></h1>
+      <div class="chips">
+        <a class="chip y" href="#cases">
+          <small>— Cases &amp; Portfólio —</small>
+          <span class="row"><span class="big">Design</span><span class="dot"><img src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/6831ef52be3b408b4ae189e7_Icon-Diamond.svg" alt=""></span></span>
+        </a>
+        <div class="chip d">
+          <span class="big">+25 Anos</span>
+          <small>de design digital</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="photo">
+      <img src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/685154002676d0fb3db739f2_Foto7.jpg" alt="Foto de Marcelo Alegria">
+      <div class="tab tl" aria-hidden="true">
+        <div class="marquee">
+          <span>Métricas</span><span>Entrevistas</span><span>Pesquisas</span><span>Design</span><span>Surveys</span>
+          <span>Métricas</span><span>Entrevistas</span><span>Pesquisas</span><span>Design</span><span>Surveys</span>
+        </div>
+      </div>
+      <a class="badge" href="#skills" aria-label="Saiba mais">
+        <div>
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="c" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+            <text font-size="12" font-weight="600" letter-spacing="6" fill="#313848" font-family="Inter"><textPath href="#c">LEARN MORE · LEARN MORE ·</textPath></text>
+          </svg>
+        </div>
+      </a>
+      <div class="tab br">
+        <a class="arrow" href="#cases" aria-label="Ver cases"><i><svg viewBox="0 0 12 12" fill="none" stroke-width="1.6"><path d="M2 10 10 2M4 2h6v6"/></svg></i></a>
+      </div>
     </div>
   </div>
 
-  <section id="skills">
-    <h2><span class="num">1</span>O que eu realmente faço?</h2>
-    <div class="skills">
-      <div class="skill"><h3>Pesquisa</h3><p>Entrevistas, testes de usabilidade e desk research para entender o problema antes da solução.</p></div>
-      <div class="skill"><h3>Estratégia de produto</h3><p>Conecto decisões de design a metas de negócio, como ativação e retenção.</p></div>
-      <div class="skill"><h3>Interface</h3><p>Fluxos, protótipos e UI com foco em clareza, acessibilidade e consistência.</p></div>
-      <div class="skill"><h3>Design systems</h3><p>Componentes e padrões que aceleram o time e mantêm a qualidade.</p></div>
+  <div class="wrap skills" id="skills">
+    <div class="cv">
+      <img src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/683860306f318a8774316fff_Foto2.jpg" alt="Currículo de Marcelo Alegria">
+      <div class="notch" aria-hidden="true"></div>
+    </div>
+    <div>
+      <img class="icon" src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/6831ee37f233131a07c2924d_Icon-Specialist.svg" alt="">
+      <h2>O que realmente<em>eu faço?</em></h2>
+      <a class="pill" href="https://marceloalegria.me/design-skills">Veja aqui <i><svg viewBox="0 0 12 12" fill="none" stroke-width="1.6"><path d="M2 10 10 2M4 2h6v6"/></svg></i></a>
+    </div>
+  </div>
+
+  <section class="cases" id="cases">
+    <div class="wrap">
+      <h2>Cases<em>&amp;Portfólio</em></h2>
+      <div class="grid">
+        <a class="card" href="https://marceloalegria.me/post/ford">
+          <div class="thumb">
+            <img class="base" src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405aef/68c1b8d458d0a09bfadc453d_ImageCase_%20Ford%20by%20Cognizant.png" alt="">
+            <img class="top" src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405aef/68c1b8d458d0a09bfadc453d_ImageCase_%20Ford%20by%20Cognizant.png" alt="Sistema para pedidos de veículos feitos pelas concessionárias">
+          </div>
+          <small>Case: Ford by Cognizant</small>
+          <span class="tag">Sistemas web</span>
+        </a>
+        <a class="card" href="https://marceloalegria.me/post/recomenda">
+          <div class="thumb">
+            <img class="base" src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405aef/68f51943b83332b9c5684e6a_ImageCase_%20SerasaRecomenda.png" alt="">
+            <img class="top" src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405aef/68f51943b83332b9c5684e6a_ImageCase_%20SerasaRecomenda.png" alt="Relatório Serasa Recomenda">
+          </div>
+          <small>Case: Recomenda</small>
+          <span class="tag">Produto digital</span>
+        </a>
+      </div>
     </div>
   </section>
 
-  <section id="cases">
-    <h2><span class="num">2</span>Cases &amp; portfólio</h2>
-
-    <a class="case" href="#">
-      <div>
-        <div class="tags"><span>Fintech</span><span>Pesquisa</span><span>Onboarding</span></div>
-        <h3>Case exemplo: onboarding de conta PJ</h3>
-        <p>Texto fictício. Aqui entram contexto, problema, meu papel e o resultado principal do projeto, em duas ou três linhas.</p>
-        <span class="more">Ver case</span>
+  <section class="contact" id="contato">
+    <div class="wrap">
+      <div class="box">
+        <h2>marcelo@stillrocker.com</h2>
+        <p>Quer conversar sobre um projeto ou uma vaga?<br>Me mande um e-mail que retorno assim que possível:</p>
+        <a class="send" href="mailto:marcelo@stillrocker.com">Escrever para o Marcelo <b>Enviar</b></a>
       </div>
-      <div class="thumb"><span>Imagem do case</span></div>
-    </a>
-
-    <a class="case" href="#">
-      <div>
-        <div class="tags"><span>B2B</span><span>Sistema web</span></div>
-        <h3>Case exemplo: painel de pedidos</h3>
-        <p>Texto fictício. Este bloco mostra como os cases ficam empilhados e como o layout se adapta no celular.</p>
-        <span class="more">Ver case</span>
-      </div>
-      <div class="thumb"><span>Imagem do case</span></div>
-    </a>
+    </div>
   </section>
-
-  <section id="contato" class="contact">
-    <h2><span class="num">3</span>Vamos conversar?</h2>
-    <p>Aberto a conversas sobre produto, UX e liderança em design.</p>
-    <a class="btn" href="mailto:marcelo@stillrocker.com">Enviar e-mail</a>
-    <a class="btn ghost" href="https://www.instagram.com/stillrocker" target="_blank" rel="noopener">Instagram</a>
-  </section>
-
-  <footer>
-    <div><b>Marcelo Alegria</b><br>Product Designer / UX</div>
-    <div>© 2026 Stillrocker · Publicado no GitHub Pages</div>
-  </footer>
 </main>
+
+<footer>
+  <div class="wrap">
+    <img class="flogo" src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/68321020ccb025a868f3dc13_LogoBottom-MarceloAlegria.svg" alt="">
+    <div class="fname">
+      <strong>Marcelo Alegria</strong>
+      <span>Product designer and UX/UI Specialist
+        <a href="https://www.instagram.com/stillrocker" target="_blank" rel="noopener">Segue no Instagram: <img src="https://cdn.prod.website-files.com/683126d3d0e2d6b0a0405a81/683126d3d0e2d6b0a0405b06_instagram.png" alt="Instagram"></a>
+      </span>
+    </div>
+  </div>
+  <p class="copy">© 2026 Stillrocker. Todos os direitos reservados.</p>
+</footer>
 </body>
 </html>
